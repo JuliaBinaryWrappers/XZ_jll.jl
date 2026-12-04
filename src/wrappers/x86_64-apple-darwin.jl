@@ -2,28 +2,17 @@
 export liblzma, liblzma_a, lzmadec, lzmainfo, xz, xzdec
 
 JLLWrappers.@generate_wrapper_header("XZ")
-JLLWrappers.@declare_library_product(liblzma, "@rpath/liblzma.5.dylib")
-JLLWrappers.@declare_file_product(liblzma_a)
-JLLWrappers.@declare_executable_product(lzmadec)
+JLLWrappers.@declare_executable_product(xzdec)
 JLLWrappers.@declare_executable_product(lzmainfo)
 JLLWrappers.@declare_executable_product(xz)
-JLLWrappers.@declare_executable_product(xzdec)
+JLLWrappers.@declare_library_product(liblzma, "@rpath/liblzma.5.dylib")
+JLLWrappers.@declare_executable_product(lzmadec)
+JLLWrappers.@declare_file_product(liblzma_a)
 function __init__()
     JLLWrappers.@generate_init_header()
-    JLLWrappers.@init_library_product(
-        liblzma,
-        "lib/liblzma.5.dylib",
-        RTLD_LAZY | RTLD_DEEPBIND,
-    )
-
-    JLLWrappers.@init_file_product(
-        liblzma_a,
-        "lib/liblzma.a",
-    )
-
     JLLWrappers.@init_executable_product(
-        lzmadec,
-        "bin/lzmadec",
+        xzdec,
+        "bin/xzdec",
     )
 
     JLLWrappers.@init_executable_product(
@@ -36,9 +25,20 @@ function __init__()
         "bin/xz",
     )
 
+    JLLWrappers.@init_library_product(
+        liblzma,
+        "lib/liblzma.5.dylib",
+        RTLD_LAZY | RTLD_DEEPBIND,
+    )
+
     JLLWrappers.@init_executable_product(
-        xzdec,
-        "bin/xzdec",
+        lzmadec,
+        "bin/lzmadec",
+    )
+
+    JLLWrappers.@init_file_product(
+        liblzma_a,
+        "lib/liblzma.a",
     )
 
     JLLWrappers.@generate_init_footer()

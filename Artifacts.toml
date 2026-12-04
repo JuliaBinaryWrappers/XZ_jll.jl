@@ -1,160 +1,160 @@
 [[XZ]]
 arch = "aarch64"
-git-tree-sha1 = "9988e893a32a319463b388ec493a6e30291cf421"
+git-tree-sha1 = "13e79303f20b7238662aee7f348a6ad47d25f578"
 os = "macos"
 
     [[XZ.download]]
-    sha256 = "ce4040de93a29f5da30e2bb1d276158c481f53a366ef5f53a375c4abf8b3af92"
-    url = "https://github.com/JuliaBinaryWrappers/XZ_jll.jl/releases/download/XZ-v5.8.4+0/XZ.v5.8.4.aarch64-apple-darwin.tar.gz"
+    sha256 = "d1ef3399e536ece03dfa44c5ed42b526cd8324aa86f4ac26e48c5c9e9a0854e8"
+    url = "https://github.com/JuliaBinaryWrappers/XZ_jll.jl/releases/download/XZ-v5.8.5+0/XZ.v5.8.5.aarch64-apple-darwin.tar.gz"
 [[XZ]]
 arch = "aarch64"
-git-tree-sha1 = "3d978407b465b06ce07ac556f0b65519969b16c4"
+git-tree-sha1 = "d11b5bb622e1dc4d1ac093451d232af8fa5304c5"
 libc = "glibc"
 os = "linux"
 
     [[XZ.download]]
-    sha256 = "cfe70d8c5f1ecc1a376082cec9cd924be23faeb45510e315287673c7df084163"
-    url = "https://github.com/JuliaBinaryWrappers/XZ_jll.jl/releases/download/XZ-v5.8.4+0/XZ.v5.8.4.aarch64-linux-gnu.tar.gz"
+    sha256 = "e1cc6ccab9fdd476ae39c4f6a79283d0cc322f948bae4dcaf10a5f62a54aada1"
+    url = "https://github.com/JuliaBinaryWrappers/XZ_jll.jl/releases/download/XZ-v5.8.5+0/XZ.v5.8.5.aarch64-linux-gnu.tar.gz"
 [[XZ]]
 arch = "aarch64"
-git-tree-sha1 = "2c8cc67326078e93d1babafd123f36ebf358cd93"
+git-tree-sha1 = "333e618d678f36d7bde70fe9d3ef61b0d97e82e4"
 libc = "musl"
 os = "linux"
 
     [[XZ.download]]
-    sha256 = "506cc8b538300803449c561d224f64fe317f6b192685c820a05cb39d1e819f74"
-    url = "https://github.com/JuliaBinaryWrappers/XZ_jll.jl/releases/download/XZ-v5.8.4+0/XZ.v5.8.4.aarch64-linux-musl.tar.gz"
+    sha256 = "45801eaf075f6224e0ed6c829c3bcfdde921589206dbf6693ebeec80064e3984"
+    url = "https://github.com/JuliaBinaryWrappers/XZ_jll.jl/releases/download/XZ-v5.8.5+0/XZ.v5.8.5.aarch64-linux-musl.tar.gz"
 [[XZ]]
 arch = "aarch64"
-git-tree-sha1 = "04d64c0b8dbb1b419e812d300ef956d19edbf46c"
+git-tree-sha1 = "6939d3a897e78e6f3005a92a6273f60408313e0a"
 os = "freebsd"
 
     [[XZ.download]]
-    sha256 = "0843d16191b0d27b4613561bc0f687fe3845ace9b4606ca0473132b30905ae25"
-    url = "https://github.com/JuliaBinaryWrappers/XZ_jll.jl/releases/download/XZ-v5.8.4+0/XZ.v5.8.4.aarch64-unknown-freebsd.tar.gz"
+    sha256 = "e9eaa727daa5b5860f5b383033dbaf2f5a871b7f95ee371225ffa2c752f14b3a"
+    url = "https://github.com/JuliaBinaryWrappers/XZ_jll.jl/releases/download/XZ-v5.8.5+0/XZ.v5.8.5.aarch64-unknown-freebsd.tar.gz"
 [[XZ]]
 arch = "armv6l"
 call_abi = "eabihf"
-git-tree-sha1 = "62ee962c52b418021a28068d517d98812669de0d"
+git-tree-sha1 = "fe3f8303d1b63d186bf04f78ad0da31dd636f99a"
 libc = "glibc"
 os = "linux"
 
     [[XZ.download]]
-    sha256 = "8cd1b3bebfb5a4700358ac479a6ca0be957d8fcec78071cf50caa293549b561f"
-    url = "https://github.com/JuliaBinaryWrappers/XZ_jll.jl/releases/download/XZ-v5.8.4+0/XZ.v5.8.4.armv6l-linux-gnueabihf.tar.gz"
+    sha256 = "c53e392db97de34623b29d92caf4d1e3aaa91077de8823b47033720e9ed30862"
+    url = "https://github.com/JuliaBinaryWrappers/XZ_jll.jl/releases/download/XZ-v5.8.5+0/XZ.v5.8.5.armv6l-linux-gnueabihf.tar.gz"
 [[XZ]]
 arch = "armv6l"
 call_abi = "eabihf"
-git-tree-sha1 = "fd0967bf6d7437bfbea1e17394ebb267fac70228"
+git-tree-sha1 = "dbe40a930f1e52483f249ece763730d9aa10403d"
 libc = "musl"
 os = "linux"
 
     [[XZ.download]]
-    sha256 = "c65ec9301081b528f212604e03ada13d60de736c87d76e5c5e3a347f29f88dbc"
-    url = "https://github.com/JuliaBinaryWrappers/XZ_jll.jl/releases/download/XZ-v5.8.4+0/XZ.v5.8.4.armv6l-linux-musleabihf.tar.gz"
+    sha256 = "a4868265c5af04b514d2d13f91761f2f1d4d9864c326597f879fff4ea3bd4d78"
+    url = "https://github.com/JuliaBinaryWrappers/XZ_jll.jl/releases/download/XZ-v5.8.5+0/XZ.v5.8.5.armv6l-linux-musleabihf.tar.gz"
 [[XZ]]
 arch = "armv7l"
 call_abi = "eabihf"
-git-tree-sha1 = "6d9ceaf4eca596e32f5688a2005ce8f6e51eadb5"
+git-tree-sha1 = "aea00196d070f26013e9c0a4574152778bbcdc59"
 libc = "glibc"
 os = "linux"
 
     [[XZ.download]]
-    sha256 = "da039528470d6840a5d10be0fed10c4185837f86e8f35d7ffaf5b9cd1d54ac58"
-    url = "https://github.com/JuliaBinaryWrappers/XZ_jll.jl/releases/download/XZ-v5.8.4+0/XZ.v5.8.4.armv7l-linux-gnueabihf.tar.gz"
+    sha256 = "cd1d192fca8e4fc84452f13fac1a7a813773d2f8a22fc4d3bd3a70c3c818ae1b"
+    url = "https://github.com/JuliaBinaryWrappers/XZ_jll.jl/releases/download/XZ-v5.8.5+0/XZ.v5.8.5.armv7l-linux-gnueabihf.tar.gz"
 [[XZ]]
 arch = "armv7l"
 call_abi = "eabihf"
-git-tree-sha1 = "520f47f70fe05300cb8575969bf4eb9b519b029f"
+git-tree-sha1 = "b7b20913697da9079711abdf9a09345a0c302370"
 libc = "musl"
 os = "linux"
 
     [[XZ.download]]
-    sha256 = "41fa0ede57889ceb4f90fc8185d21acd2dd7980e8850ca2f75834841aae22b6f"
-    url = "https://github.com/JuliaBinaryWrappers/XZ_jll.jl/releases/download/XZ-v5.8.4+0/XZ.v5.8.4.armv7l-linux-musleabihf.tar.gz"
+    sha256 = "b4a4b1ec1f19b1f45453f92d2d6a4f6bc6ed3c3e96d0e4af18b4469e45fd6b48"
+    url = "https://github.com/JuliaBinaryWrappers/XZ_jll.jl/releases/download/XZ-v5.8.5+0/XZ.v5.8.5.armv7l-linux-musleabihf.tar.gz"
 [[XZ]]
 arch = "i686"
-git-tree-sha1 = "057ebd3ac836e24cbd20948e736f757112e69f55"
+git-tree-sha1 = "e74b83f03db4e7665f2fdc8396865eac8f6ad1fb"
 libc = "glibc"
 os = "linux"
 
     [[XZ.download]]
-    sha256 = "84e8dbf5d26bfdfebb34ab919da2213f0582a173226030b92f1a504404970978"
-    url = "https://github.com/JuliaBinaryWrappers/XZ_jll.jl/releases/download/XZ-v5.8.4+0/XZ.v5.8.4.i686-linux-gnu.tar.gz"
+    sha256 = "576d9b11f6cc61678f3af299690664d9cb9e8cecbd293fc00b41cffcc7775978"
+    url = "https://github.com/JuliaBinaryWrappers/XZ_jll.jl/releases/download/XZ-v5.8.5+0/XZ.v5.8.5.i686-linux-gnu.tar.gz"
 [[XZ]]
 arch = "i686"
-git-tree-sha1 = "9b014a428914a18accfa075ea0dffe98ee4b11a4"
+git-tree-sha1 = "262cc3a5d8dd016bf38ab1b1c4a6ad1ca97ee476"
 libc = "musl"
 os = "linux"
 
     [[XZ.download]]
-    sha256 = "5b9048a4e6181020caf9329597e3764304efcf65ee18a8f6c6852eaf21b52155"
-    url = "https://github.com/JuliaBinaryWrappers/XZ_jll.jl/releases/download/XZ-v5.8.4+0/XZ.v5.8.4.i686-linux-musl.tar.gz"
+    sha256 = "e6c1000758d120745740fa4d017cd8c4769862eee34ba5c3776422d966cc115f"
+    url = "https://github.com/JuliaBinaryWrappers/XZ_jll.jl/releases/download/XZ-v5.8.5+0/XZ.v5.8.5.i686-linux-musl.tar.gz"
 [[XZ]]
 arch = "i686"
-git-tree-sha1 = "d441d6b74ecb842b074c9dad7efb34b60912d241"
+git-tree-sha1 = "c8580660381dab442b1b6da49cd9e9e5b1941305"
 os = "windows"
 
     [[XZ.download]]
-    sha256 = "684645ea5501a147e78fdaa142c2da493f311578dfe290002d7f01f32dcbc18c"
-    url = "https://github.com/JuliaBinaryWrappers/XZ_jll.jl/releases/download/XZ-v5.8.4+0/XZ.v5.8.4.i686-w64-mingw32.tar.gz"
+    sha256 = "39a737f05fdc28b7d70c2522e54e18f371945496733159b892d60165f3f7a407"
+    url = "https://github.com/JuliaBinaryWrappers/XZ_jll.jl/releases/download/XZ-v5.8.5+0/XZ.v5.8.5.i686-w64-mingw32.tar.gz"
 [[XZ]]
 arch = "powerpc64le"
-git-tree-sha1 = "e54cad8df4132672d245930ebcc896a797f5a506"
+git-tree-sha1 = "e8d837cb75b703e4b60293ee366aa9d4cb8ccc4b"
 libc = "glibc"
 os = "linux"
 
     [[XZ.download]]
-    sha256 = "f092ed444e6b8d86125357abe8cb06ac19086affd45734704d482d69814ba379"
-    url = "https://github.com/JuliaBinaryWrappers/XZ_jll.jl/releases/download/XZ-v5.8.4+0/XZ.v5.8.4.powerpc64le-linux-gnu.tar.gz"
+    sha256 = "68ae60f758f2b5f2cff6ce8a863efd8372cb9b51b58d14e6e33b415e2caf753e"
+    url = "https://github.com/JuliaBinaryWrappers/XZ_jll.jl/releases/download/XZ-v5.8.5+0/XZ.v5.8.5.powerpc64le-linux-gnu.tar.gz"
 [[XZ]]
 arch = "riscv64"
-git-tree-sha1 = "a43e6ee359345ba8596af26ea30dd92e5c931998"
+git-tree-sha1 = "f144a991d6655fa6677f2bf76d1fc954f2379591"
 libc = "glibc"
 os = "linux"
 
     [[XZ.download]]
-    sha256 = "af98c3e5cf5d0cb63de998b7d9371c5e034182e953fa58d7694382a5d0408e40"
-    url = "https://github.com/JuliaBinaryWrappers/XZ_jll.jl/releases/download/XZ-v5.8.4+0/XZ.v5.8.4.riscv64-linux-gnu.tar.gz"
+    sha256 = "05d3e58f1b8076d7496375b56a81bd8b143f24d5e56721b8c6211fa5b006e8d9"
+    url = "https://github.com/JuliaBinaryWrappers/XZ_jll.jl/releases/download/XZ-v5.8.5+0/XZ.v5.8.5.riscv64-linux-gnu.tar.gz"
 [[XZ]]
 arch = "x86_64"
-git-tree-sha1 = "2b9a92098c866e7a20417c40640c482db05970ec"
+git-tree-sha1 = "84ca5a56fc5fcb88b30012a17d32c365ab62266a"
 os = "macos"
 
     [[XZ.download]]
-    sha256 = "e6ba32a87c7d0e9beabd2aa1d5ea815123cc301b8c57563ee4148341be326996"
-    url = "https://github.com/JuliaBinaryWrappers/XZ_jll.jl/releases/download/XZ-v5.8.4+0/XZ.v5.8.4.x86_64-apple-darwin.tar.gz"
+    sha256 = "0f6995819c8d59ad05d848343bceeaacc5d63ff297cfc1d2f781711c663a63be"
+    url = "https://github.com/JuliaBinaryWrappers/XZ_jll.jl/releases/download/XZ-v5.8.5+0/XZ.v5.8.5.x86_64-apple-darwin.tar.gz"
 [[XZ]]
 arch = "x86_64"
-git-tree-sha1 = "6cafe736a02a8af26a5f4d7c8725378452dbf763"
+git-tree-sha1 = "177a22f37ad87489bda08a9c573c9e215a7915b4"
 libc = "glibc"
 os = "linux"
 
     [[XZ.download]]
-    sha256 = "64f1b743e24d4ea4f1003e1c769ad325b1e43be6c9e6bf69f1722835d47eadf2"
-    url = "https://github.com/JuliaBinaryWrappers/XZ_jll.jl/releases/download/XZ-v5.8.4+0/XZ.v5.8.4.x86_64-linux-gnu.tar.gz"
+    sha256 = "95ce180ca0a7977a4779fc57a0eedfaa725654fe98afb9b34d6398535b383bb7"
+    url = "https://github.com/JuliaBinaryWrappers/XZ_jll.jl/releases/download/XZ-v5.8.5+0/XZ.v5.8.5.x86_64-linux-gnu.tar.gz"
 [[XZ]]
 arch = "x86_64"
-git-tree-sha1 = "4f6124c4f37551dbc242051a3e2beebc46e0721e"
+git-tree-sha1 = "2333217187159d63da76f13bc53388a0c5170076"
 libc = "musl"
 os = "linux"
 
     [[XZ.download]]
-    sha256 = "7abfe6f001abb2214ab063db8ae8785ae6cd33ce3f0df30be6fde89e240eb869"
-    url = "https://github.com/JuliaBinaryWrappers/XZ_jll.jl/releases/download/XZ-v5.8.4+0/XZ.v5.8.4.x86_64-linux-musl.tar.gz"
+    sha256 = "4e765c35aaaee4594c48d7890ea7ebd30a4ad33be22491a7ff9489756925b170"
+    url = "https://github.com/JuliaBinaryWrappers/XZ_jll.jl/releases/download/XZ-v5.8.5+0/XZ.v5.8.5.x86_64-linux-musl.tar.gz"
 [[XZ]]
 arch = "x86_64"
-git-tree-sha1 = "7e3daf8f7f3c3e5aedf23d235a8f5ef130b24020"
+git-tree-sha1 = "b4920dc7548cd8bd55268cf40d38b56eb52c449a"
 os = "freebsd"
 
     [[XZ.download]]
-    sha256 = "29d56de3bf18843f07fe0547a7ff6be2e1133a817eac96daf89687d1c0ec5d46"
-    url = "https://github.com/JuliaBinaryWrappers/XZ_jll.jl/releases/download/XZ-v5.8.4+0/XZ.v5.8.4.x86_64-unknown-freebsd.tar.gz"
+    sha256 = "f593e4225d3de988f6283909a236e48b79d7f8fc986f7a42d71375c597eaf31d"
+    url = "https://github.com/JuliaBinaryWrappers/XZ_jll.jl/releases/download/XZ-v5.8.5+0/XZ.v5.8.5.x86_64-unknown-freebsd.tar.gz"
 [[XZ]]
 arch = "x86_64"
-git-tree-sha1 = "836a239b5f12627f2e84bf622c10ea6767ca8653"
+git-tree-sha1 = "fefccbdbd70e58b970b0070f7eb2ea7ce8871eb4"
 os = "windows"
 
     [[XZ.download]]
-    sha256 = "5647eb8d66a9ef0bb8cb05e9735dd86e63ae50332234e8e1f5e9f621770b0c26"
-    url = "https://github.com/JuliaBinaryWrappers/XZ_jll.jl/releases/download/XZ-v5.8.4+0/XZ.v5.8.4.x86_64-w64-mingw32.tar.gz"
+    sha256 = "72db40ae367070ea5eef844faa9a273c2f42621f15e8d43aefe1fa88a860a071"
+    url = "https://github.com/JuliaBinaryWrappers/XZ_jll.jl/releases/download/XZ-v5.8.5+0/XZ.v5.8.5.x86_64-w64-mingw32.tar.gz"
